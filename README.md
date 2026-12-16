@@ -81,6 +81,8 @@ We initialize Mask R-CNN with ImageNet-1K pretrained backbones and train for 12 
 
 ### Semantic Segmentation
 
+We initialize Semantic FPN with ImageNet-1K pretrained backbones and train for 40K iterations using 512 × 512 crops. We report single-scale mIoU on the ADE20K validation set.
+
 | Backbone | ADE20K mIoU (%) |
 |:---------|----------------:|
 | LOL-T | **41.9** |
