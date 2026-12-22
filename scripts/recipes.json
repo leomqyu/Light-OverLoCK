@@ -1,0 +1,63 @@
+{
+  "shared": {
+    "epochs": 300,
+    "cooldown_epochs": 10,
+    "warmup_epochs": 20,
+    "warmup_lr": 0.000001,
+    "min_lr": 0.00001,
+    "clip_grad": 5,
+    "aux_weight": 0.4,
+    "mesa_start_epoch": 75,
+    "smoothing": 0.1,
+    "auto_augment": "rand-m9-mstd0.5-inc1",
+    "erase_prob": 0.25
+  },
+  "T": {
+    "gpus": 3,
+    "batch_per_gpu": 672,
+    "lr": 0.006,
+    "weight_decay": 0.05,
+    "drop_path": 0.1,
+    "ema_decay": 0.9994,
+    "mesa": 0,
+    "mixup": 0,
+    "cutmix": 0,
+    "color_jitter": 0,
+    "seed": 42,
+    "epoch": 305,
+    "weights": "model",
+    "crop_pct": 0.9
+  },
+  "S": {
+    "gpus": 4,
+    "batch_per_gpu": 400,
+    "lr": 0.003,
+    "weight_decay": 0.1,
+    "drop_path": 0.05,
+    "ema_decay": 0.9995,
+    "mesa": 1,
+    "mixup": 0.8,
+    "cutmix": 1,
+    "color_jitter": 0.4,
+    "seed": 47,
+    "epoch": 309,
+    "weights": "model",
+    "crop_pct": 0.95
+  },
+  "B": {
+    "gpus": 8,
+    "batch_per_gpu": 640,
+    "lr": 0.008,
+    "weight_decay": 0.05,
+    "drop_path": 0.1,
+    "ema_decay": 0.9998,
+    "mesa": 1,
+    "mixup": 0.8,
+    "cutmix": 1,
+    "color_jitter": 0.4,
+    "seed": 42,
+    "epoch": 299,
+    "weights": "ema",
+    "crop_pct": 0.945
+  }
+}
